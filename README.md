@@ -10,4 +10,4 @@ I'm learning data science and machine learning with Python.
 
 ## Tools
 
-`Python` `pandas` `NumPy` `Matplotlib` `seaborn` `Google Colab`
+`Python` `pandas` `NumPy` `Matplotlib` `seaborn` `Google Colab` `scikit-learn`
