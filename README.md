@@ -1,6 +1,6 @@
 # Hi, I'm Waqas 👋
 
-I'm learning data science and machine learning with Python.
+I'm an MS Data Science student at Arden University, building projects in Python.
 
 ## What I work on
 
